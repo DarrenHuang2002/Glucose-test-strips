@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第1頁" id="8TPsH8yMEGnf1Va4KJla">
+    <mxGraphModel dx="680" dy="357" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="690" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-11" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Input RGB test strip crop" vertex="1">
+          <mxGeometry height="30" width="170" x="260.51" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-19" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Convert to the Lab color space and separate into the L*, a*, and b* channels." vertex="1">
+          <mxGeometry height="30" width="235" x="227.5" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-22" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Estimate each channel&#39;s illumination layer by applying multiscale Retinex with guided filtering." vertex="1">
+          <mxGeometry height="30" width="260" x="218.76999999999998" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-5" parent="1" style="whiteSpace=wrap;html=1;" value="Create a Gaussian reference matrix with the same width and height as input image." vertex="1">
+          <mxGeometry height="30" width="260" x="215.51" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-14" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-6" parent="1" style="whiteSpace=wrap;html=1;" value="Use SVD to obtain the largest singular value of the reference matrix and each color channel." vertex="1">
+          <mxGeometry height="30" width="253.49" x="218.76999999999998" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-15" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-7" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&#x9;&lt;td&gt;Compute each channel’s compensation factor from the largest singular values and channel means.&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="30" width="284.75" x="202.62" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-18" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-8" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;p&gt;Scale the singular values by the compensation factor and reconstruct the image channel.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="284.75" x="203.13" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-13" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.498;entryY=-0.08;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-24" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-21" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Compute each channel’s reflectance layer from its image and illumination layer." vertex="1">
+          <mxGeometry height="30" width="235" x="228.01" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-26" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-23" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;p&gt;Apply percentile stretching to the L* reflectance layer.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="284.75" x="202.88" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-28" edge="1" parent="1" source="6x-IQXzwA6-IN2dC82Om-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6x-IQXzwA6-IN2dC82Om-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-25" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;br&gt;&lt;p&gt;Merge the three reflectance layers and convert the result back to RGB.&lt;/p&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="214.75" x="238.14" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="6x-IQXzwA6-IN2dC82Om-27" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Output" vertex="1">
+          <mxGeometry height="30" width="120" x="285" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
