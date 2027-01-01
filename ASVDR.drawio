@@ -31,8 +31,8 @@
         <mxCell id="TSQALJuajx5Mtei-nHH5-13" edge="1" parent="1" source="TSQALJuajx5Mtei-nHH5-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TSQALJuajx5Mtei-nHH5-12" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="TSQALJuajx5Mtei-nHH5-10" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;fillColor=none;" value="YOLO one-class anomaly detection" vertex="1">
-          <mxGeometry height="30" width="180" x="255" y="260" as="geometry" />
+        <mxCell id="TSQALJuajx5Mtei-nHH5-10" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;fillColor=none;" value="One-class anomaly detection" vertex="1">
+          <mxGeometry height="30" width="145" x="273" y="260" as="geometry" />
         </mxCell>
         <mxCell id="TSQALJuajx5Mtei-nHH5-15" edge="1" parent="1" source="TSQALJuajx5Mtei-nHH5-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TSQALJuajx5Mtei-nHH5-14" value="">
           <mxGeometry relative="1" as="geometry" />
