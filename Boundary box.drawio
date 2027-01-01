@@ -11,10 +11,10 @@
           <mxGeometry height="30" width="120" x="279.49" y="40" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-13" edge="1" parent="3O7LN6estSZ5W4h_mwEh-1" source="DftLsQIbV3YV6FL5rvRO-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="DftLsQIbV3YV6FL5rvRO-2">
-          <mxGeometry relative="1" x="-0.0889" as="geometry">
+          <mxGeometry relative="1" x="0.0122" as="geometry">
             <Array as="points">
               <mxPoint x="339.5" y="130" />
-              <mxPoint x="240" y="130" />
+              <mxPoint x="247" y="130" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -33,18 +33,18 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-2" parent="3O7LN6estSZ5W4h_mwEh-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;fontFamily=Times New Roman;" value="YOLO-Seg extract&lt;div&gt;electrode exposure window&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="143.75" x="168.12" y="150" as="geometry" />
+          <mxGeometry height="30" width="143.75" x="175.13" y="150" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-17" edge="1" parent="3O7LN6estSZ5W4h_mwEh-1" source="DftLsQIbV3YV6FL5rvRO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="DftLsQIbV3YV6FL5rvRO-6">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.1166" as="geometry">
             <Array as="points">
-              <mxPoint x="240" y="240" />
+              <mxPoint x="247" y="240" />
               <mxPoint x="339.5" y="240" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-3" parent="3O7LN6estSZ5W4h_mwEh-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;fontFamily=Times New Roman;" value="Locate the four window edges" vertex="1">
-          <mxGeometry height="30" width="160" x="159.99" y="198" as="geometry" />
+          <mxGeometry height="30" width="160" x="167.01" y="198" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-16" edge="1" parent="3O7LN6estSZ5W4h_mwEh-1" source="DftLsQIbV3YV6FL5rvRO-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="DftLsQIbV3YV6FL5rvRO-5">
           <mxGeometry relative="1" as="geometry" />
