@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="NM92YR-izKk9UCI80h_y">
-    <mxGraphModel dx="982" dy="516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="690" pageHeight="980" math="0" shadow="0">
+    <mxGraphModel dx="817" dy="429" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="690" pageHeight="980" math="0" shadow="0">
       <root>
         <mxCell id="3O7LN6estSZ5W4h_mwEh-0" />
         <mxCell id="3O7LN6estSZ5W4h_mwEh-1" parent="3O7LN6estSZ5W4h_mwEh-0" />
@@ -33,7 +33,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-2" parent="3O7LN6estSZ5W4h_mwEh-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;fontFamily=Times New Roman;" value="YOLO-Seg extract&lt;div&gt;electrode exposure window&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="160" x="160" y="150" as="geometry" />
+          <mxGeometry height="30" width="143.75" x="168.12" y="150" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-17" edge="1" parent="3O7LN6estSZ5W4h_mwEh-1" source="DftLsQIbV3YV6FL5rvRO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="DftLsQIbV3YV6FL5rvRO-6">
           <mxGeometry relative="1" as="geometry">
@@ -44,13 +44,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-3" parent="3O7LN6estSZ5W4h_mwEh-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;fontFamily=Times New Roman;" value="Locate the four window edges" vertex="1">
-          <mxGeometry height="30" width="170" x="155" y="198" as="geometry" />
+          <mxGeometry height="30" width="160" x="159.99" y="198" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-16" edge="1" parent="3O7LN6estSZ5W4h_mwEh-1" source="DftLsQIbV3YV6FL5rvRO-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="DftLsQIbV3YV6FL5rvRO-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="DftLsQIbV3YV6FL5rvRO-4" parent="3O7LN6estSZ5W4h_mwEh-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;fontFamily=Times New Roman;" value="Compute Retinex reflectance and grayscale gradients" vertex="1">
-          <mxGeometry height="30" width="160" x="360" y="150" as="geometry" />
+        <mxCell id="DftLsQIbV3YV6FL5rvRO-4" parent="3O7LN6estSZ5W4h_mwEh-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;fontFamily=Times New Roman;" value="Compute grayscale gradients" vertex="1">
+          <mxGeometry height="30" width="143.75" x="360" y="150" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-18" edge="1" parent="3O7LN6estSZ5W4h_mwEh-1" source="DftLsQIbV3YV6FL5rvRO-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="DftLsQIbV3YV6FL5rvRO-6">
           <mxGeometry relative="1" as="geometry">
@@ -61,7 +61,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-5" parent="3O7LN6estSZ5W4h_mwEh-1" style="whiteSpace=wrap;html=1;fillColor=none;fontFamily=Times New Roman;" value="Locate six vertical and six horizontal electrode edges" vertex="1">
-          <mxGeometry height="30" width="160" x="360" y="198" as="geometry" />
+          <mxGeometry height="30" width="143.75" x="360" y="198" as="geometry" />
         </mxCell>
         <mxCell id="DftLsQIbV3YV6FL5rvRO-19" edge="1" parent="3O7LN6estSZ5W4h_mwEh-1" source="DftLsQIbV3YV6FL5rvRO-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="DftLsQIbV3YV6FL5rvRO-7">
           <mxGeometry relative="1" as="geometry" />
